@@ -61,11 +61,11 @@
     "smoke": "node scripts/smoke-pack.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.3",
-    "@types/node": "26.6.5",
-    "@vitest/coverage-v8": "5.0.5",
-    "prettier": "3.9.10",
+    "@biomejs/biome": "2.6.9",
+    "@types/node": "26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
+    "prettier": "3.10.1",
     "typescript": "7.0.2",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   }
 }
